@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm MatthewPaprika
 
-<!--
-**MatthewPaprika/MatthewPaprika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer who enjoys coffee brewing
 
-Here are some ideas to get you started:
+> Game developer — SQL & PostgreSQL — learning German — tabletop RPGs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 🔨 Building a static site generator
+- 📍 Around Berkeley
+
+### A few things about me
+
+- 🌱 Learning Hebrew and Estonian
+- 📍 Based in Berkeley
+- 🔭 Currently building a tiny web service
+- 🎯 Interested in open source and web performance
+
+### Daily drivers
+
+- `JavaScript & Node.js`
+- `Kotlin`
+- `TypeScript & React`
+- `Rust & WebAssembly`
+- `C++ & Python`
+- `TypeScript & Node.js`
+
+### Fun fact
+
+- ⚡ I debug better after coffee.
